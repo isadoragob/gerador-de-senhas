@@ -1,0 +1,96 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: #121214;
+    color: #e1e1e6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background: #202024;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    width: 100%;
+    max-width: 400px;
+}
+
+h1 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    text-align: center;
+    color: #4ea8de;
+}
+
+.output-container {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+#password-display {
+    flex: 1;
+    padding: 10px;
+    background: #121214;
+    border: 1px solid #323238;
+    color: #fff;
+    border-radius: 4px 0 0 4px;
+    font-size: 1.1rem;
+    text-align: center;
+}
+
+#copy-btn {
+    padding: 10px 15px;
+    background: #4ea8de;
+    border: none;
+    color: #fff;
+    border-radius: 0 4px 4px 0;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#copy-btn:hover { background: #3a8ebd; }
+
+.control-group, .checkbox-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 0.9rem;
+}
+
+input[type="range"] {
+    width: 100%;
+}
+
+.checkbox-group label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+    cursor: pointer;
+}
+
+#generate-btn {
+    width: 100%;
+    padding: 12px;
+    background: #00b37e;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+#generate-btn:hover { background: #00875f; }
